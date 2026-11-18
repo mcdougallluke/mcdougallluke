@@ -2,6 +2,7 @@
 
 <p align="center">
   Senior iOS Engineer at <b>Target</b>
+  <img src="https://cdn.simpleicons.org/target/CC0000" alt="Target" height="16" align="absmiddle" />
 </p>
 
 <p align="center">
@@ -21,10 +22,11 @@
 
 ### Experience
 
-- **iOS Engineer** (Target · `2024 — present`)
+- **Senior iOS Engineer** (Target · `2026 — present`)
+- **iOS Engineer** (Target · `2024 — 2026`)
 - **Space Domain SWE Intern** (HII Mission Technologies · `2024`)
-- **R&D Intern** (Sandia National Laboratories · `2023 — 2024`)
 - **SWE Intern** (Target · `2023`)
+- **R&D Intern** (Sandia National Laboratories · `2023 — 2024`)
 
 B.S. Computer Science, minor in Mathematics · `2024`
 
