@@ -2,7 +2,6 @@
 
 <p align="center">
   Senior iOS Engineer at <b>Target</b>
-  <img src="https://cdn.simpleicons.org/target/CC0000" alt="Target" height="16" align="absmiddle" />
 </p>
 
 <p align="center">
